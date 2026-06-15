@@ -1,0 +1,6 @@
+{
+  "name": "学生成绩统计分析工具",
+  "description": "成绩统计与趋势分析系统，支持导入Excel，自动计算平均分、标准差、百分位数、四分位数、偏度、变异系数，提供强大的搜索与箱线图可视化分析功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
